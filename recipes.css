@@ -1,3 +1,5 @@
+
+
 body {
     margin: 0px;
     padding: 0px
@@ -8,7 +10,13 @@ main {
 }
 
 footer{
-    padding: 24px, 0px, 24px, 0px
+
+    padding: 24px 0px 24px 10px;
+    width: 100%;
+    position: absolute;
+    bottom: 20px;
+    background-color: #B4CF66;
+    font-size: 200%;
 }
 
 img{
@@ -18,5 +26,35 @@ img{
 
 nav{
     border-bottom: 1px solid black;
-    padding: 16px
+    padding: 16px;
+    background-color: #FF5A33;
+    color: white
+}
+
+a{
+    text-decoration: none;
+}
+main a:visited{
+    color: green;
+}
+
+nav a:visited{
+    color: white;
+
+}
+
+
+h1{
+    color: rgb(5, 102, 5)
+}
+
+.grid-container{
+display: grid;
+box-sizing: border-box;
+grid-template-columns: repeat(4, 1fr)
+}
+
+
+table tr:nth-child(even){
+    background-color: rgb(225, 217, 217);
 }
